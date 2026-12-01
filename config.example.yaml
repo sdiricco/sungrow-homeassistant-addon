@@ -1,0 +1,10 @@
+# Esempio di configurazione dell'add-on (scheda "Configurazione" in Home Assistant).
+# Per i test in locale usa invece un file .env (escluso da git) con:
+#   APP_KEY=...  API_ACCESS_KEY=...  USER_ACCOUNT=...  USER_PASSWORD=...
+# NON committare credenziali reali.
+
+app_key: "YOUR_APP_KEY_HERE"
+api_access_key: "YOUR_API_ACCESS_KEY_HERE"
+user_account: "your_username"
+user_password: "your_password"
+scan_interval: 300

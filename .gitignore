@@ -1,0 +1,32 @@
+# .env files (contengono credenziali)
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+data/
+*.json
+*.log
+
+# Home Assistant specific
+secrets.yaml
+dist/

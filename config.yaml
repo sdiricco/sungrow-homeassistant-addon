@@ -1,0 +1,26 @@
+name: Sungrow iSolarCloud
+version: "1.1.0"
+slug: sungrow
+description: Dati in tempo reale dell'impianto fotovoltaico Sungrow (iSolarCloud) via MQTT
+url: "https://github.com/sdiricco/sungrow-homeassistant-addon"
+arch:
+  - aarch64
+  - amd64
+  - armv7
+init: false
+startup: application
+boot: auto
+services:
+  - mqtt:need
+options:
+  app_key: ""
+  api_access_key: ""
+  user_account: ""
+  user_password: ""
+  scan_interval: 300
+schema:
+  app_key: str
+  api_access_key: password
+  user_account: str
+  user_password: password
+  scan_interval: int(60,3600)?
